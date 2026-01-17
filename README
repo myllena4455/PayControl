@@ -1,4 +1,4 @@
-# 💸 Nome do Projeto (Ex: Subly / PayWatch)
+# 💸 PayControl
 
 Gerenciador de assinaturas e gastos recorrentes para ajudar você a não perder o controle do seu dinheiro.
 ( em desenvolvimento)
@@ -77,3 +77,4 @@ Gerenciador de assinaturas e gastos recorrentes para ajudar você a não perder 
 3. Configure o arquivo `.env` com a URL do seu banco de dados.
 
  
+
