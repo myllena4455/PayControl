@@ -18,63 +18,7 @@ Lucas neves: Backend / Frontend
    - `cd frontend && npm install`
 3. Configure o arquivo `.env` com a URL do seu banco de dados.
 
- ( em desenvolvimento ainda nao iniciado)# 💸 Nome do Projeto (Ex: Subly / PayWatch)
+ ( em desenvolvimento ainda nao iniciado)
 
-Gerenciador de assinaturas e gastos recorrentes para ajudar você a não perder o controle do seu dinheiro.
 
-## 🚀 Tecnologias
-- **Frontend:** Next.js, Tailwind CSS
-- **Backend:** Node.js, TypeScript, PostgreSQL
-- **ORM:** Prisma
-
-## 👥 Equipe
-- **[Seu Nome]**: Backend / Frontend (defina aqui)
-- **[Nome do Amigo]**: Backend / Frontend (defina aqui)
-
-## 🛠️ Como rodar o projeto
-1. Clone o repositório
-2. Instale as dependências:
-   - `cd backend && npm install`
-   - `cd frontend && npm install`
-3. Configure o arquivo `.env` com a URL do seu banco de dados.# 💸 Nome do Projeto (Ex: Subly / PayWatch)
-
-Gerenciador de assinaturas e gastos recorrentes para ajudar você a não perder o controle do seu dinheiro.
-
-## 🚀 Tecnologias
-Frontend: Next.js, Tailwind CSS
-Backend: Node.js, TypeScript, PostgreSQL
-ORM: Prisma
-
-## 👥 Equipe
-Myllena: Backend / Frontend 
-Lucas neves: Backend / Frontend 
-
-## 🛠️ Como rodar o projeto
-1. Clone o repositório
-2. Instale as dependências:
-   - `cd backend && npm install`
-   - `cd frontend && npm install`
-3. Configure o arquivo `.env` com a URL do seu banco de dados.
-
- ( em desenvolvimento ainda nao iniciado)# 💸 Nome do Projeto (Ex: Subly / PayWatch)
-
-Gerenciador de assinaturas e gastos recorrentes para ajudar você a não perder o controle do seu dinheiro.
-
-## 🚀 Tecnologias
-- **Frontend:** Next.js, Tailwind CSS
-- **Backend:** Node.js, TypeScript, PostgreSQL
-- **ORM:** Prisma
-
-## 👥 Equipe
-- **[Seu Nome]**: Backend / Frontend (defina aqui)
-- **[Nome do Amigo]**: Backend / Frontend (defina aqui)
-
-## 🛠️ Como rodar o projeto
-1. Clone o repositório
-2. Instale as dependências:
-   - `cd backend && npm install`
-   - `cd frontend && npm install`
-3. Configure o arquivo `.env` com a URL do seu banco de dados.
-
- 
 
